@@ -1,0 +1,100 @@
+{
+  "restaurants": [
+    {
+      "name": "Mama Put Corner",
+      "tier": "Budget",
+      "joy": 3,
+      "menu": [
+        [
+          "Jollof rice & chicken",
+          4.5
+        ],
+        [
+          "Pounded yam & egusi",
+          6
+        ],
+        [
+          "Fried plantain",
+          1.5
+        ],
+        [
+          "Zobo drink",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "The Terrace Grill",
+      "tier": "Mid-range",
+      "joy": 6,
+      "menu": [
+        [
+          "Grilled chicken & chips",
+          14
+        ],
+        [
+          "Suya platter",
+          18
+        ],
+        [
+          "Seafood pasta",
+          24
+        ],
+        [
+          "Fresh juice",
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Skyline Lounge",
+      "tier": "Fine dining",
+      "joy": 10,
+      "menu": [
+        [
+          "Steak & truffle fries",
+          65
+        ],
+        [
+          "Lobster thermidor",
+          95
+        ],
+        [
+          "Chef’s tasting menu",
+          140
+        ],
+        [
+          "Vintage wine",
+          180
+        ]
+      ]
+    }
+  ],
+  "npcEvents": [
+    {
+      "icon": "🚨",
+      "h": "{n} kicked out of {place}",
+      "body": "{n} couldn’t pay {amt} after dining at {place}. Staff escorted them out and their account is frozen for 5 minutes."
+    },
+    {
+      "icon": "📜",
+      "h": "Quick notice shocks a tenant",
+      "body": "{n} served {n2} a quick notice to vacate. {n2} says it’s unfair."
+    },
+    {
+      "icon": "🎉",
+      "h": "{n} wins the weekend raffle",
+      "body": "{n} walked away with {amt}. Everyone wants to know what they’ll do with it."
+    },
+    {
+      "icon": "🔦",
+      "h": "Blackout hits the city",
+      "body": "Landlords with generators and solar power are the most popular people in town tonight."
+    },
+    {
+      "icon": "⚠️",
+      "h": "Fake listing warning",
+      "body": "Players are warned about a fake rent listing that cost {n2} {amt}. Check before you pay."
+    }
+  ]
+}

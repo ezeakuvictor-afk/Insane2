@@ -1,0 +1,137 @@
+{
+  "costSplit": [
+    [
+      "rent",
+      0.4
+    ],
+    [
+      "food",
+      0.25
+    ],
+    [
+      "transport",
+      0.12
+    ],
+    [
+      "utilities",
+      0.1
+    ],
+    [
+      "data",
+      0.06
+    ],
+    [
+      "other",
+      0.07
+    ]
+  ],
+  "categories": {
+    "rent": [
+      "🏠",
+      "Rent",
+      "#7c3aed"
+    ],
+    "food": [
+      "🍔",
+      "Food",
+      "#d97706"
+    ],
+    "transport": [
+      "🚌",
+      "Transport",
+      "#2563eb"
+    ],
+    "utilities": [
+      "⚡",
+      "Electricity",
+      "#ca8a04"
+    ],
+    "data": [
+      "📶",
+      "Phone & data",
+      "#0891b2"
+    ],
+    "other": [
+      "🧾",
+      "Other bills",
+      "#6b7280"
+    ],
+    "salary": [
+      "💼",
+      "Salary",
+      "#16a34a"
+    ],
+    "family": [
+      "👪",
+      "Family",
+      "#db2777"
+    ],
+    "market": [
+      "📈",
+      "Stocks",
+      "#4f46e5"
+    ],
+    "coins": [
+      "🪙",
+      "Meme coins",
+      "#ea580c"
+    ],
+    "tenants": [
+      "🏘️",
+      "Rent income",
+      "#059669"
+    ],
+    "staff": [
+      "🧑‍💼",
+      "Staff",
+      "#0d9488"
+    ],
+    "promo": [
+      "📣",
+      "Promo & advice",
+      "#be185d"
+    ],
+    "start": [
+      "🍼",
+      "Birth",
+      "#6b7280"
+    ],
+    "friends": [
+      "🤝",
+      "Friends",
+      "#0ea5e9"
+    ],
+    "property": [
+      "🏗️",
+      "Property",
+      "#a16207"
+    ],
+    "dining": [
+      "🍽️",
+      "Dining out",
+      "#e11d48"
+    ],
+    "furniture": [
+      "🛋️",
+      "Furniture",
+      "#8b5cf6"
+    ]
+  },
+  "parentThanks": {
+    "mom": [
+      "Thank you, my dear ❤️ You didn’t have to.",
+      "Aww, you’re such a good child. God bless you!",
+      "Thank you sweetheart. Keep some for yourself too."
+    ],
+    "dad": [
+      "Thank you. Make sure you’re saving too.",
+      "Good. That shows responsibility.",
+      "Appreciated. Don’t overspend."
+    ]
+  },
+  "fare": {
+    "perUnit": 0.04,
+    "min": 0.4,
+    "ecoSwing": 0.3
+  }
+}

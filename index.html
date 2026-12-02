@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Insane Internet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div id="auth"><div class="card center" style="max-width:420px;margin:40px auto">Loading…</div></div>
+<div id="inside" class="hidden">
+  <div class="inbar"><div id="inHud"></div><b id="inTitle">Your home</b><button class="alt" id="inFurnBtn" onclick="furnToggle()">🛋️ Furnish</button></div>
+  <div id="inMsg"></div>
+  <div id="inToast"></div>
+  <canvas id="inCv"></canvas>
+  <div id="inFurn" class="hidden"></div>
+  <div id="inBottom">
+    <div id="gBox" class="hidden"></div>
+    <div id="inFab"><button id="inPhone" class="fab hidden" onclick="venuePhone()" aria-label="Phone">📱</button><button id="inDoor" class="fab" onclick="exitHome()" aria-label="Leave">🚪</button></div>
+    <div id="inSayRow" class="hidden"><input id="inSayBox" maxlength="60" placeholder="Say something…" onkeydown="if(event.key==='Enter')venueSay()"><button onclick="venueSay()">Send</button></div>
+  </div>
+</div>
+<div id="invBox" class="hidden"></div>
+<nav id="nav" class="hidden">
+  <button id="nh" onclick="go('home')">🏠<br>Home</button>
+  <button id="nq" onclick="go('place')">🏡<br>My place</button>
+  <button id="np" onclick="go('phone')">📱<br>Phone<span class="dot hidden" id="ndot"></span></button>
+</nav>
+<button id="appHome" class="hidden" onclick="appHomeTap()" aria-label="Close app"></button>
+<script src="utils.js"></script>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="economy.js"></script>
+<script src="character.js"></script>
+<script src="state.js"></script>
+<script src="finance.js"></script>
+<script src="property.js"></script>
+<script src="events.js"></script>
+<script src="place.js"></script>
+<script src="inside.js"></script>
+<script src="furnish.js"></script>
+<script src="social.js"></script>
+<script src="classifieds.js"></script>
+<script src="market.js"></script>
+<script src="business.js"></script>
+<script src="news.js"></script>
+<script src="friendzy.js"></script>
+<script src="layout.js"></script>
+<script src="world.js"></script>
+<script src="realfriends.js"></script>
+<script src="realworld.js"></script>
+<script src="profile.js"></script>
+<script src="rentals.js"></script>
+<script src="venue.js"></script>
+<script src="map.js"></script>
+<script src="invites.js"></script>
+<script src="ui.js"></script>
+<script src="boot.js"></script>
+<script type="module" src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);--bg:#f4f5f7;--card:#fff;--tx:#1a1d23;--mu:#6b7280;--ac:#6c4cf5;--bd:#e3e5ea;--good:#16a34a;--bad:#dc2626;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111318;--card:#1b1e26;--tx:#eceef3;--mu:#9aa1b0;--ac:#8b73ff;--bd:#2a2e39;--good:#4ade80;--bad:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111318;--card:#1b1e26;--tx:#eceef3;--mu:#9aa1b0;--ac:#8b73ff;--bd:#2a2e39;--good:#4ade80;--bad:#f87171;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:84px}
+.wrap{max-width:560px;margin:0 auto;padding:12px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;margin:10px 0}
+h1{font-size:20px;margin:4px 0}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mu);margin:0 0 8px}
+.mu{color:var(--mu);font-size:13px}
+.big{font-size:32px;font-weight:700}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;color:#fff}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 0}
+button{font:inherit;border:0;border-radius:10px;padding:8px 14px;background:var(--ac);color:#fff;cursor:pointer}
+button.alt{background:var(--bg);color:var(--tx);border:1px solid var(--bd)}
+button:disabled{opacity:.45}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;flex:1;max-width:55%}
+.bar i{display:block;height:100%;background:var(--ac)}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+.center{text-align:center;padding:30px 14px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);display:flex;justify-content:center;gap:10px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));z-index:9}
+nav button{flex:1;max-width:240px;background:transparent;color:var(--mu);font-size:13px;position:relative}
+nav button.on{color:var(--ac);font-weight:700}
+.dot{position:absolute;top:0;right:28%;background:var(--bad);color:#fff;border-radius:99px;font-size:11px;min-width:18px;padding:0 5px}
+.phone{max-width:340px;margin:8px auto;border:8px solid #2b2f3a;border-radius:38px;background:var(--bg);overflow:hidden}
+.status{display:flex;justify-content:space-between;padding:8px 18px;font-size:12px;font-weight:600;background:var(--card)}
+.screen{height:62vh;min-height:380px;overflow:auto;padding:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 6px}
+.app{background:none;color:var(--tx);padding:4px;text-align:center;font-size:12px;position:relative}
+.app .ic{display:grid;place-items:center;font-size:30px;width:58px;height:58px;margin:0 auto 4px;border-radius:16px;background:var(--card);border:1px solid var(--bd)}
+.app.soon{opacity:.45}
+.app .dot{top:-2px;right:14px}
+.back{background:none;color:var(--ac);padding:0 0 8px}
+.msg{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 10px;margin:6px 0}
+.thr{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;color:var(--tx)}
+.dot2{background:var(--bad);color:#fff;border-radius:99px;font-size:11px;padding:0 7px}
+.b{max-width:80%;padding:7px 11px;border-radius:14px;background:var(--card);border:1px solid var(--bd);margin:4px 0}
+.b.me{margin-left:auto;background:var(--ac);color:#fff;border-color:var(--ac)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.stories{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.st{font-size:11px;text-align:center;flex:none;width:56px}
+.ring{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:26px;background:var(--card);border:3px solid #f43f5e;margin:0 auto 2px}
+.ring.me{border-color:var(--bd)}
+.photo{height:170px;border-radius:12px;display:grid;place-items:center;font-size:64px;margin:6px 0}
+.lk{padding:2px 10px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.tile{aspect-ratio:1;border-radius:8px;display:grid;place-items:center;font-size:30px}
+.igtabs{display:flex;gap:6px;margin-bottom:8px}.igtabs button{flex:1}
+input{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px;width:100%}
+.spark{width:70px;height:26px;flex:none}.spark.big{width:100%;height:90px;margin:8px 0}
+#auth{position:fixed;inset:0;background:var(--bg);z-index:50;overflow:auto;padding:12px;padding-top:calc(12px + env(safe-area-inset-top,0px))}
+#inside{position:fixed;inset:0;z-index:40;background:#14171f;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#inside.hidden{display:none}
+.inbar{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;color:#eceef3}
+#inCv{flex:1;width:100%;min-height:0;touch-action:none;display:block}
+#inMsg,#inHud{padding:6px 12px;color:#cfd3dc;text-align:center;font-size:13px;min-height:28px}
+.hidden{display:none}
+#inTitle{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:30%;font-size:13px}
+#inFurn{max-height:40vh;overflow:auto;padding:10px 12px;background:var(--card);color:var(--tx);border-top:1px solid var(--bd)}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.fgrid button{padding:6px 4px;font-size:12px}
+
+#inChat{display:flex;justify-content:flex-end;gap:6px;padding:6px 12px}#inSayRow{display:flex;gap:6px;flex:1;min-width:0}#inSayRow.hidden{display:none}#inSayRow input{flex:1;min-width:0}#inDoor{font-size:22px;padding:6px 14px}
+#appHome{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(66px + env(safe-area-inset-bottom,0px));width:52px;height:52px;border-radius:50%;border:4px solid #fff;background:rgba(40,44,58,.85);box-shadow:0 2px 10px rgba(0,0,0,.35);z-index:10;padding:0}#appHome.hidden{display:none}
+.inbar{justify-content:center;gap:14px}
+
+/* top bar: time and stats on the left, place in the middle; messages sit under it; phone and door float above the send bar */
+.inbar #inHud{padding:0;min-height:0;text-align:left;font-size:12px;white-space:pre-line;min-width:64px;line-height:1.3}
+.inbar #inTitle{flex:1;max-width:none;text-align:center}
+.inbar{justify-content:space-between;gap:10px}
+#inMsg{min-height:0;padding:4px 12px;font-size:12px}#inMsg:empty{display:none}
+#inBottom{position:relative}
+#inSayRow{display:flex;gap:6px;padding:6px 12px}#inSayRow.hidden{display:none}#inSayRow input{flex:1;min-width:0}
+#inFab{position:absolute;right:12px;bottom:100%;margin-bottom:10px;display:flex;flex-direction:column;gap:10px;z-index:2}
+.fab{width:52px;height:52px;border-radius:50%;border:3px solid #fff;background:rgba(40,44,58,.85);box-shadow:0 2px 10px rgba(0,0,0,.35);font-size:24px;padding:0;display:flex;align-items:center;justify-content:center}
+.fab.hidden{display:none}
+
+/* phone pulled out on a shared floor: only the phone is drawn, the floor stays visible and tappable around it */
+body.vp .wrap{position:fixed;left:0;right:0;top:0;max-width:none;margin:0;padding:calc(64px + env(safe-area-inset-top,0px)) 12px 0;background:transparent;pointer-events:none;z-index:45;overflow:hidden}
+body.vp .phone{pointer-events:auto;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+body.vp nav{display:none}
+body.vp #appHome{z-index:50;bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+
+/* text pictures */
+.photo.txt{height:auto;min-height:170px;padding:16px;text-align:center;font-weight:700;line-height:1.25;overflow:hidden;word-break:break-word}
+.photo.txt textarea{width:100%;background:transparent;border:0;outline:0;box-shadow:none;resize:none;text-align:center;font:inherit;font-weight:700;line-height:1.25;color:inherit;padding:0;margin:0;overflow:hidden}
+.photo.txt textarea::placeholder{color:inherit;opacity:.55}
+.tile.txt{font-size:11px;font-weight:700;padding:6px;text-align:center;overflow:hidden;line-height:1.15;word-break:break-word}
+.sw{width:34px;height:34px;min-width:34px;padding:0;border-radius:50%;border:2px solid rgba(0,0,0,.18);display:inline-grid;place-items:center;position:relative;overflow:hidden;font-size:16px}
+.sw.on{outline:3px solid #6d4ff0;outline-offset:2px}
+.sw.pick{background:#fff;cursor:pointer}
+.sw.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+
+/* gestures: the box floats above the send bar, left of the round buttons */
+#gBox{position:absolute;left:12px;right:80px;bottom:100%;margin-bottom:10px;z-index:3;background:rgba(30,34,46,.94);color:#fff;border:2px solid #fff;border-radius:16px;padding:10px;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+#gBox.hidden{display:none}
+#gBox .gt{font-size:13px;font-weight:700;margin-bottom:8px;text-align:center}
+#gBox .gb{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}#gBox .gb.two{grid-template-columns:1fr 1fr}
+#gBox .gb button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:22px;padding:6px 2px;line-height:1.1}
+#gBox .gb button span{font-size:10px;font-weight:600}
+#gBox .gb.two button{flex-direction:row;justify-content:center;font-size:14px;padding:10px 4px}
+#gBox .gb button.yes{background:#16a34a}#gBox .gb button.no{background:#6b7280}
+#gBox .gx{display:block;margin:8px auto 0;background:transparent;border:0;color:#cfd3dc;font-size:12px;padding:2px 10px;text-decoration:underline}
+
+/* house invitations: a floating box over everything, like the gesture box, shown wherever the guest is */
+#invBox{position:fixed;left:12px;right:12px;top:calc(12px + env(safe-area-inset-top,0px));max-width:420px;margin:0 auto;z-index:70;background:rgba(30,34,46,.96);color:#fff;border:2px solid #fff;border-radius:16px;padding:10px;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+#invBox.hidden{display:none}
+#invBox .gt{font-size:13px;font-weight:700;margin-bottom:6px;text-align:center}
+#invBox .mu2{font-size:12px;color:#cfd3dc;text-align:center;margin-bottom:8px}
+#invBox .bad{font-size:12px;color:#fca5a5;text-align:center;margin-bottom:6px}
+#invBox .gb{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#invBox .gb button{font-size:14px;padding:10px 4px}
+#invBox .gb button.yes{background:#16a34a}#invBox .gb button.no{background:#6b7280}
+#invBox .gx{display:block;margin:6px auto 0;background:transparent;border:0;color:#cfd3dc;font-size:12px;padding:2px 10px;text-decoration:underline}
+
+/* info messages: a solid card that slides in from the left edge, then retreats */
+#inToast{position:absolute;left:0;top:calc(56px + env(safe-area-inset-top,0px));max-width:78%;z-index:5;background:#2b2f3a;color:#fff;border:2px solid #fff;border-left:0;border-radius:0 14px 14px 0;padding:10px 14px;font-size:13px;line-height:1.35;box-shadow:0 4px 16px rgba(0,0,0,.45);transform:translateX(-110%);transition:transform .35s ease;pointer-events:none}
+#inToast.show{transform:translateX(0)}

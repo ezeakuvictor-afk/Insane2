@@ -1,0 +1,109 @@
+{
+  "classes": [
+    {
+      "id": "Struggling",
+      "w": 30,
+      "bal": [
+        20,
+        150
+      ],
+      "cost": 12,
+      "color": "#dc2626",
+      "jobs": [
+        "Day laborer",
+        "Street vendor",
+        "Cleaner"
+      ],
+      "home": "room",
+      "homeAmen": []
+    },
+    {
+      "id": "Working",
+      "w": 40,
+      "bal": [
+        150,
+        800
+      ],
+      "cost": 18,
+      "color": "#d97706",
+      "jobs": [
+        "Bus driver",
+        "Cashier",
+        "Factory worker",
+        "Mechanic"
+      ],
+      "home": "studio",
+      "homeAmen": []
+    },
+    {
+      "id": "Middle",
+      "w": 20,
+      "bal": [
+        1000,
+        5000
+      ],
+      "cost": 30,
+      "color": "#2563eb",
+      "jobs": [
+        "Teacher",
+        "Nurse",
+        "Accountant",
+        "Engineer"
+      ],
+      "home": "flat2",
+      "homeAmen": [
+        "fence"
+      ]
+    },
+    {
+      "id": "Wealthy",
+      "w": 7,
+      "bal": [
+        10000,
+        50000
+      ],
+      "cost": 80,
+      "color": "#7c3aed",
+      "jobs": [
+        "Doctor",
+        "Lawyer",
+        "Business owner"
+      ],
+      "home": "duplex",
+      "homeAmen": [
+        "gen",
+        "fence"
+      ]
+    },
+    {
+      "id": "Elite",
+      "w": 3,
+      "bal": [
+        100000,
+        1000000
+      ],
+      "cost": 250,
+      "color": "#b45309",
+      "jobs": [
+        "CEO",
+        "Fund manager",
+        "Media mogul"
+      ],
+      "startJob": true,
+      "home": "mansion",
+      "homeAmen": [
+        "gen",
+        "solar",
+        "water",
+        "fence"
+      ]
+    }
+  ],
+  "limits": {
+    "Struggling": 30,
+    "Working": 150,
+    "Middle": 800,
+    "Wealthy": 5000,
+    "Elite": 50000
+  }
+}

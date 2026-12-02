@@ -1,0 +1,94 @@
+{
+ "eliteJobs": [
+  "Board Member",
+  "Managing Director",
+  "Heir Apparent",
+  "Venture Partner"
+ ],
+ "board": [
+  {
+   "t": "Delivery rider",
+   "pay": 40,
+   "req": 0
+  },
+  {
+   "t": "Cleaner",
+   "pay": 38,
+   "req": 0
+  },
+  {
+   "t": "Cashier",
+   "pay": 45,
+   "req": 10
+  },
+  {
+   "t": "Security guard",
+   "pay": 50,
+   "req": 10
+  },
+  {
+   "t": "Barista",
+   "pay": 52,
+   "req": 20
+  },
+  {
+   "t": "Shop assistant",
+   "pay": 55,
+   "req": 20
+  },
+  {
+   "t": "Call-center agent",
+   "pay": 65,
+   "req": 30
+  },
+  {
+   "t": "Mechanic",
+   "pay": 80,
+   "req": 40
+  },
+  {
+   "t": "Office assistant",
+   "pay": 90,
+   "req": 45
+  },
+  {
+   "t": "Sales rep",
+   "pay": 100,
+   "req": 50
+  },
+  {
+   "t": "Teacher",
+   "pay": 110,
+   "req": 55
+  },
+  {
+   "t": "Junior analyst",
+   "pay": 140,
+   "req": 65
+  },
+  {
+   "t": "Nurse",
+   "pay": 150,
+   "req": 70
+  },
+  {
+   "t": "Software developer",
+   "pay": 200,
+   "req": 80
+  }
+ ],
+ "companies": [
+  "Kano Foods",
+  "Lagos Logistics",
+  "Sunrise Retail",
+  "BlueNile Bank",
+  "Harmattan Media",
+  "Ikoyi Hospital",
+  "Zenith Works",
+  "Cowrie Telecom",
+  "Palm Hotels",
+  "Eko Motors",
+  "Maple School",
+  "Atlas Tech"
+ ]
+}

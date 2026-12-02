@@ -1,0 +1,14 @@
+{
+  "types": {
+    "job": [
+      "💼",
+      "Job opening",
+      "pay/day"
+    ],
+    "rent": [
+      "🏠",
+      "For rent",
+      "per day"
+    ]
+  }
+}

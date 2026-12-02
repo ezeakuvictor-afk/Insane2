@@ -1,0 +1,86 @@
+{
+  "stocks": [
+    [
+      "Burger Barn",
+      "BRGR",
+      "🍔",
+      24
+    ],
+    [
+      "Cloudly",
+      "CLD",
+      "☁️",
+      140
+    ],
+    [
+      "Zoom Rides",
+      "ZMR",
+      "🚕",
+      62
+    ],
+    [
+      "Glimpse Inc",
+      "GLMP",
+      "📸",
+      95
+    ],
+    [
+      "NovaBank",
+      "NVB",
+      "🏦",
+      210
+    ]
+  ],
+  "coinPool": [
+    [
+      "Moon Cat",
+      "MCAT",
+      "🐱"
+    ],
+    [
+      "Wojak Bucks",
+      "WOJ",
+      "😭"
+    ],
+    [
+      "Banana Fund",
+      "BNNA",
+      "🍌"
+    ],
+    [
+      "Doge Jr",
+      "DOJR",
+      "🐕"
+    ],
+    [
+      "Rocket Fuel",
+      "FUEL",
+      "🚀"
+    ],
+    [
+      "Pizza Token",
+      "PZZA",
+      "🍕"
+    ],
+    [
+      "Frog Coin",
+      "FROG",
+      "🐸"
+    ],
+    [
+      "Diamond Hands",
+      "DHND",
+      "💎"
+    ]
+  ],
+  "coinEmoji": [
+    "🐸",
+    "🐱",
+    "🚀",
+    "💎",
+    "🍌",
+    "🔥",
+    "👑",
+    "🦄"
+  ]
+}

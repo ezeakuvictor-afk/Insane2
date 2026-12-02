@@ -1,0 +1,185 @@
+{
+  "jobs": [
+    "Barista",
+    "Cashier",
+    "Mechanic",
+    "Teacher",
+    "Courier",
+    "Chef",
+    "Designer"
+  ],
+  "personalities": {
+    "friendly": {
+      "greet": [
+        "Hey {name}!! So good to hear from you 😄",
+        "Hiii {name}! How are you?",
+        "Omg hey! I was just thinking about you"
+      ],
+      "reply": [
+        "Haha yes!! Tell me more",
+        "That’s awesome, I’m so happy for you",
+        "Aw you’re the best, seriously",
+        "Lol same! We should hang out soon"
+      ],
+      "job": [
+        "Work’s good! Being a {job} keeps me busy but I love it",
+        "I’m a {job}. Honestly not bad. Are you looking for work?"
+      ],
+      "money": [
+        "Money’s tight for everyone, hang in there. You’ve got this!",
+        "I wish I could help more. Maybe check the Jobs app?"
+      ],
+      "give": [
+        "Of course! Anything for you 🙏",
+        "Say no more, sending it now ❤️"
+      ],
+      "refuse": [
+        "I’m so sorry, I’m stretched thin right now 😞",
+        "Wish I could, but I’m low too. Try again later?"
+      ],
+      "thanks": [
+        "Aww thank you!! You’re too kind ❤️",
+        "Omg thank you so much!"
+      ],
+      "visit": [
+        "Nice place you’ve got! 😍",
+        "So cozy here!"
+      ],
+      "busy": [
+        "Ah I wish! I’m tied up today. Next time?"
+      ],
+      "bye": [
+        "Thanks for having me! 🏠❤️"
+      ]
+    },
+    "grumpy": {
+      "greet": [
+        "Oh. Hi.",
+        "What is it, {name}?",
+        "Yeah, hey."
+      ],
+      "reply": [
+        "Mm.",
+        "If you say so.",
+        "Not sure I care, but ok.",
+        "Fine. Whatever works."
+      ],
+      "job": [
+        "Being a {job} is exhausting. Don’t ask.",
+        "Work is work. I’m a {job}, what do you expect?"
+      ],
+      "money": [
+        "Don’t ask me for money.",
+        "Everyone’s broke. Deal with it."
+      ],
+      "give": [
+        "Fine. Don’t make it a habit.",
+        "Take it. Don’t ask again soon."
+      ],
+      "refuse": [
+        "No.",
+        "Not happening."
+      ],
+      "thanks": [
+        "Hm. Thanks.",
+        "Didn’t ask, but fine. Thanks."
+      ],
+      "visit": [
+        "Hmm. It’s fine, I guess.",
+        "Where do I sit?"
+      ],
+      "busy": [
+        "Not today."
+      ],
+      "bye": [
+        "Okay. I’m leaving."
+      ]
+    },
+    "funny": {
+      "greet": [
+        "Look who finally texted 😂",
+        "{name}!! Did you miss me or the free entertainment?",
+        "Yo! Quick, say something funny"
+      ],
+      "reply": [
+        "I’m crying 😂",
+        "Ok that’s actually hilarious",
+        "Stop it 💀",
+        "Plot twist: I agree with you"
+      ],
+      "job": [
+        "Being a {job} is 10% skill, 90% pretending to know what I’m doing",
+        "I’m a {job}. The pay is a rumor."
+      ],
+      "money": [
+        "My bank account is a haunted house 👻",
+        "Money? Never heard of her."
+      ],
+      "give": [
+        "Say less 😂 check your bank alert",
+        "Sent! You owe me a plate of rice 🍚"
+      ],
+      "refuse": [
+        "My wallet just laughed at me 💀",
+        "Guy I’m broke too 😭"
+      ],
+      "thanks": [
+        "Legend!! I’ll name my goat after you",
+        "Ayy my financial hero 😂"
+      ],
+      "visit": [
+        "Nice house! Can I move in? 😂",
+        "Is that a generator or a snoring dragon?"
+      ],
+      "busy": [
+        "Can’t, I’m allergic to responsibility today 😂"
+      ],
+      "bye": [
+        "That was fun! Bring snacks next time 😂"
+      ]
+    },
+    "shy": {
+      "greet": [
+        "Oh, hi… didn’t expect a message.",
+        "Um, hey {name}.",
+        "Hi… how are you?"
+      ],
+      "reply": [
+        "Oh, cool 🙂",
+        "Um, I agree.",
+        "Sorry, I’m bad at texting 😅",
+        "Thanks for telling me"
+      ],
+      "job": [
+        "Um, I work as a {job}. It’s okay.",
+        "I’m a {job}. What about you?"
+      ],
+      "money": [
+        "Oh… I’m not great with money either.",
+        "Sorry, I can’t really help with that."
+      ],
+      "give": [
+        "Um, sure. Here you go…",
+        "Okay… I just sent it."
+      ],
+      "refuse": [
+        "Sorry, I really can’t right now…",
+        "Um, I don’t have it, sorry."
+      ],
+      "thanks": [
+        "Oh wow, thank you so much…",
+        "Th-thanks, really."
+      ],
+      "visit": [
+        "Um, your place is nice…",
+        "Is it okay if I sit here?"
+      ],
+      "busy": [
+        "Sorry, I can’t come today…"
+      ],
+      "bye": [
+        "Thanks for having me…"
+      ]
+    }
+  }
+}
